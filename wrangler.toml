@@ -1,0 +1,10 @@
+name = "isleaihono"
+main = "server.js"  # your actual Worker file
+compatibility_date = "2025-09-02"
+compatibility_flags = ["nodejs_compat"]
+
+workers_dev = true
+
+
+[vars]
+FRONTEND_URL = "https://isleai.pages.dev"
